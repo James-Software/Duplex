@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Orb from "./components/Orb";
 import { getSessionUser } from "@/lib/auth";
 
 function GitHubMark({ className = "" }: { className?: string }) {
@@ -72,7 +71,6 @@ export default async function LandingPage({
   // on the cross-origin redirect (CORS) instead of performing a full navigation.
   return (
     <div className="relative flex min-h-full flex-col bg-wash text-ink">
-      <Orb />
       <header className="relative z-10 border-b border-line bg-card">
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
           <span className="font-display text-xl font-bold tracking-tight">Duplex</span>
